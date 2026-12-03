@@ -1,0 +1,9 @@
+PACBOT - MUNDO HIELO
+
+fondo.png: paisaje de fondo solamente (sin plataformas jugables).
+
+Carpeta estructuras/: recortes de estructuras/plataformas para colocarlas como objetos jugables.
+
+spritesheet_hielo.png: referencia visual del mundo completo.
+
+El fondo se encuentra en la raiz del ZIP para que sea facil localizarlo.
