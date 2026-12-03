@@ -1,0 +1,27 @@
+PAC BOT - VERSION MEJORADA CON NPCs Y PLATAFORMAS POR MUNDO
+
+CONTENIDO
+- Dos personajes principales: ROJO y ROSA.
+- Tres mundos en este orden: Reino Nocturno, Mundo de Hielo y Mundo Volcán.
+- Plataformas con apariencia diferente en cada mundo: hierba, hielo y roca volcánica.
+- NPCs decorativos con mensajes de apoyo en los tres mundos.
+- Tres enemigos morados por mundo: al tocarlos, el jugador afectado retrocede tres plataformas.
+- Cámara con zoom dinámico: se aleja cuando los dos jugadores se separan en altura para mantenerlos visibles.
+- En el segundo mundo, el NPC mago azul da un impulso de salto alto al aterrizar sobre su base.
+- Transiciones ilustradas entre mapas y pantalla de victoria al completar los tres mundos.
+
+CÓMO EJECUTAR
+1. Descomprime el ZIP completo.
+2. Abre la carpeta Pac Bot Juego en Visual Studio Code.
+3. Abre una terminal dentro de esa carpeta.
+4. Instala la dependencia con: python -m pip install -r requirements.txt
+5. Ejecuta: python main.py
+
+CONTROLES
+Jugador rojo: A / D para moverse, W para saltar.
+Jugador rosa: flechas izquierda/derecha para moverse, flecha arriba para saltar.
+ESC: volver al menú.
+
+NOTA
+No muevas ni renombres la carpeta assets. El juego carga los fondos, personajes, plataformas,
+NPCs y pantallas desde esas rutas relativas.

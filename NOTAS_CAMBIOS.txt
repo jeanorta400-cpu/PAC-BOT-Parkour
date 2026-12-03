@@ -1,0 +1,9 @@
+PAC BOT JUEGO - CAMBIOS DE ESTA VERSION
+
+1. Enemigos del mundo 1, 2 y 3 reubicados en las esquinas opuestas a la siguiente plataforma de salto. Sus zonas de contacto son más compactas para dejar libre la ruta de aterrizaje.
+2. Al tocar un enemigo aparece el mensaje ELIMINADO. Se conserva la penalización de retroceder tres plataformas.
+3. El NPC de poder del mundo de hielo ahora requiere permanecer sobre su plataforma durante 1 segundo. Cada jugador puede activarlo por separado.
+4. El salto potenciado alcanza aproximadamente el doble de altura normal.
+5. El poder se conserva durante el resto del mundo de hielo y hasta que cada jugador alcanza la mitad superior del mundo volcánico; entonces se desactiva.
+
+Para ejecutar: instalar pygame con `pip install -r requirements.txt` y ejecutar `python main.py`.
